@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CV | Jamal Naghizade</title>
+<meta name="description" content="Curriculum vitae of Jamal Naghizade: Landau School (Baku), published researcher on gender and online discourse, women's rights advocate." />
+<link rel="canonical" href="https://jamalnaghizade.com/cv/" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="CV | Jamal Naghizade" />
+<meta property="og:url" content="https://jamalnaghizade.com/cv/" />
+<meta property="og:image" content="https://jamalnaghizade.com/og-image.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --cream: #FAF7F0; --paper: #FFFFFF; --ink: #1A1F1A; --ink-soft: #4A524A;
+    --ivy: #1E3A2B; --ivy-deep: #14291E; --gold: #A8853B; --line: #E3DDD0;
+    --gutter: clamp(16px, 5vw, 56px);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', -apple-system, sans-serif; color: var(--ink);
+    background: var(--cream); -webkit-font-smoothing: antialiased;
+  }
+  a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(250, 247, 240, 0.92);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar {
+    max-width: 1000px; margin: 0 auto; padding: 14px var(--gutter);
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .back {
+    font-family: 'Playfair Display', Georgia, serif; font-size: 1.05rem; font-weight: 600;
+    color: var(--ivy-deep); text-decoration: none;
+  }
+  .back span { color: var(--gold); }
+  .back::before { content: '\2190'; margin-right: 10px; color: var(--gold); font-family: 'Inter', sans-serif; }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 10px 20px;
+    font-size: 0.74rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+    text-decoration: none; border: 1px solid var(--ivy); transition: background 0.25s ease, color 0.25s ease;
+  }
+  .btn-primary { background: var(--ivy); color: var(--cream); }
+  .btn-primary:hover { background: var(--ivy-deep); }
+  .btn-ghost { color: var(--ivy); }
+  .btn-ghost:hover { background: var(--ivy); color: var(--cream); }
+
+  main { max-width: 1000px; margin: 0 auto; padding: 36px var(--gutter) 80px; }
+  .label {
+    font-size: 0.74rem; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase;
+    color: var(--gold); text-align: center; margin-bottom: 26px;
+  }
+  .page {
+    display: block; width: 100%; height: auto; aspect-ratio: 1488 / 2104;
+    background: var(--paper);
+    box-shadow: 0 1px 3px rgba(20, 41, 30, 0.08), 0 14px 40px rgba(20, 41, 30, 0.12);
+    margin: 0 auto 32px;
+  }
+  .page:last-of-type { margin-bottom: 0; }
+  footer { text-align: center; padding: 0 var(--gutter) 48px; font-size: 0.8rem; color: var(--ink-soft); }
+  footer a { color: var(--ivy); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="back" href="/">Jamal <span>Naghizade</span></a>
+    <div class="actions">
+      <a class="btn btn-primary" href="/Jamal-Naghizade-CV.pdf" target="_blank" rel="noopener">Open PDF</a>
+      <a class="btn btn-ghost" href="/Jamal-Naghizade-CV.pdf" download="Jamal-Naghizade-CV.pdf">Download</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <p class="label">Curriculum Vitae</p>
+  <img class="page" src="page-1.png" width="1488" height="2104"
+       alt="Jamal Naghizade CV, page 1 of 2: education, selected honour, leadership and economic empowerment, analytical and professional experience." />
+  <img class="page" src="page-2.png" width="1488" height="2104" loading="lazy"
+       alt="Jamal Naghizade CV, page 2 of 2: research, community and public engagement, selected projects, languages and skills." />
+</main>
+
+<footer>
+  <p>Back to <a href="/">jamalnaghizade.com</a></p>
+</footer>
+
+</body>
+</html>
